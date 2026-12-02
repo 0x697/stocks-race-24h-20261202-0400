@@ -1,0 +1,9 @@
+NVDAX: envelope $400, firstClose $153.99, sellStep 1623497 raw (~$2.5), buy sizes 120, sell sizes 244, maxQty 396133268
+fills precomputed 0.5s
+bar 360: frontier 162, best terminal $6.67 (5s)
+bar 720: frontier 172, best terminal $42.96 (9s)
+bar 1080: frontier 177, best terminal $50.17 (13s)
+bar 1439: frontier 182, best terminal $55.18 (18s)
+FINAL NVDAX dev PnL: $55.176081 (cash 6592737, qty 291501844)
+trades: 133
+saved schedule-NVDAX-400000000.json

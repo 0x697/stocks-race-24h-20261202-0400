@@ -1,0 +1,9 @@
+QQQX: envelope $500, firstClose $663.07, sellStep 377034 raw (~$2.5), buy sizes 120, sell sizes 241, maxQty 90865194
+fills precomputed 0.5s
+bar 360: frontier 181, best terminal $2.60 (8s)
+bar 720: frontier 181, best terminal $4.57 (13s)
+bar 1080: frontier 181, best terminal $6.50 (18s)
+bar 1439: frontier 181, best terminal $6.50 (22s)
+FINAL QQQX dev PnL: $6.496804 (cash 506489977, qty 1026)
+trades: 53
+saved schedule-QQQX-500000000.json

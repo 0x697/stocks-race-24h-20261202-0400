@@ -1,0 +1,9 @@
+TSLAX: envelope $200, firstClose $412.87, sellStep 605511 raw (~$2.5), buy sizes 120, sell sizes 242, maxQty 146533662
+fills precomputed 0.4s
+bar 360: frontier 81, best terminal $2.96 (2s)
+bar 720: frontier 81, best terminal $4.51 (3s)
+bar 1080: frontier 82, best terminal $8.35 (4s)
+bar 1439: frontier 83, best terminal $8.44 (5s)
+FINAL TSLAX dev PnL: $8.441932 (cash 94613301, qty 27251923)
+trades: 51
+saved schedule-TSLAX-200000000.json

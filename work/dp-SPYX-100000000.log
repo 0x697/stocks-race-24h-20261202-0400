@@ -1,0 +1,9 @@
+SPYX: envelope $100, firstClose $740.61, sellStep 337559 raw (~$2.5), buy sizes 120, sell sizes 241, maxQty 81351719
+fills precomputed 0.4s
+bar 360: frontier 41, best terminal $0.10 (1s)
+bar 720: frontier 41, best terminal $0.36 (1s)
+bar 1080: frontier 41, best terminal $0.53 (1s)
+bar 1439: frontier 41, best terminal $0.53 (1s)
+FINAL SPYX dev PnL: $0.531499 (cash 100527705, qty 512)
+trades: 26
+saved schedule-SPYX-100000000.json
